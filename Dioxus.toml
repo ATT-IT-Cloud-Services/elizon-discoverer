@@ -1,0 +1,23 @@
+[application]
+name = "elizon-discoverer"
+
+[bundle]
+identifier = "app.elizon.discoverer"
+publisher = "ZEMAGG"
+icon = ["assets/icon.png"]
+short_description = "elizon entdecken"
+long_description = "Die Marken-App von elizon. Services, Rechnungen und Support in einem nativen Rahmen; auf iPhone, iPad, Mac und Android ohne Shop und Checkout."
+category = "Business"
+copyright = "© 2026 ZEMAGG"
+
+[permissions]
+notifications = { description = "Push-Benachrichtigungen für Service- und Rechnungsereignisse" }
+
+[bundle.deb]
+section = "net"
+depends = ["libwebkit2gtk-4.1-0", "libgtk-3-0"]
+
+[android]
+min_sdk = 24
+target_sdk = 35
+compile_sdk = 35

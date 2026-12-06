@@ -1,0 +1,16 @@
+[package]
+name = "elizon-discoverer"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.85"
+authors = ["Ignite"]
+description = "elizon discoverer — the elizon brand app"
+publish = false
+
+[dependencies]
+dioxus = { version = "0.7.10", features = ["desktop", "mobile", "document", "logger"] }
+ignite-app-kit = { path = "vendor/ignite-app-kit" }
+
+[[bin]]
+name = "elizon-discoverer"
+path = "src/main.rs"
