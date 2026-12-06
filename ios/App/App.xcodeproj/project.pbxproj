@@ -7,11 +7,11 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		B69A4B0CBD2DBF7EAD3F9219 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 0B8A4229B901E32131F9033E /* main.m */; };
+		37094D018EA8D4CCCD65177A /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 0E254D69BCB6BBA722760FBD /* main.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		0B8A4229B901E32131F9033E /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = main.m; path = ../../xcodegen/wrapper/main.m; sourceTree = "<group>"; };
+		0E254D69BCB6BBA722760FBD /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = main.m; path = ../../xcodegen/wrapper/main.m; sourceTree = "<group>"; };
 		504EC3041FED79650016851F /* elizon-discoverer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = "elizon-discoverer.app"; path = "elizon-discoverer.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -45,7 +45,7 @@
 		504EC3061FED79650016851F /* App */ = {
 			isa = PBXGroup;
 			children = (
-				0B8A4229B901E32131F9033E /* main.m */,
+				0E254D69BCB6BBA722760FBD /* main.m */,
 			);
 			name = App;
 			path = .;
@@ -61,14 +61,14 @@
 				504EC3001FED79650016851F,
 				504EC3011FED79650016851F,
 				504EC3021FED79650016851F,
-				0FAF469E91CB80A1EC34377F /* Build Rust app */,
+				665949DF8991DF7164EF200E /* Build Rust app */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = App;
-			productName = App;
+			productName = "elizon-discoverer";
 			productReference = 504EC3041FED79650016851F /* elizon-discoverer.app */;
 			productType = "com.apple.product-type.application";
 		};
@@ -117,7 +117,7 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		0FAF469E91CB80A1EC34377F /* Build Rust app */ = {
+		665949DF8991DF7164EF200E /* Build Rust app */ = {
 			isa = PBXShellScriptBuildPhase;
 			alwaysOutOfDate = 1;
 			buildActionMask = 2147483647;
@@ -140,7 +140,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				B69A4B0CBD2DBF7EAD3F9219 /* main.m in Sources */,
+				37094D018EA8D4CCCD65177A /* main.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
