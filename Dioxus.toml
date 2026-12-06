@@ -2,7 +2,7 @@
 name = "elizon-discoverer"
 
 [bundle]
-identifier = "app.elizon.discoverer"
+identifier = "com.ignitepanel.discoverer"
 publisher = "ZEMAGG"
 icon = ["assets/icon.png"]
 short_description = "elizon entdecken"
